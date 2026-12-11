@@ -162,15 +162,6 @@
 <template id="robotTemplate"><div class="robot-wrap"><div class="robot-aura"></div><div class="robot" data-mood="idle"><div class="antenna"><i></i></div><div class="ear left"></div><div class="ear right"></div><div class="robot-head"><div class="head-shine"></div><div class="face"><div class="eye left"></div><div class="eye right"></div><div class="mouth"></div><div class="cheek left"></div><div class="cheek right"></div></div></div><div class="robot-neck"></div><div class="robot-body"><div class="core"><i></i></div><div class="body-line"></div></div><div class="arm left"><i></i></div><div class="arm right"><i></i></div><div class="jet"><i></i></div><div class="scan-wave"></div></div><div class="magnetic-hover-ring" aria-hidden="true"></div><div class="robot-shadow"></div></div></template>
 <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card" id="modalCard"></div></div>
 <script>
-  const GAME_VERSION = '1'; 
-  const url = new URL(window.location.href);
-
-  if (url.searchParams.get('v') !== GAME_VERSION) {
-    url.searchParams.set('v', GAME_VERSION);
-    window.location.replace(url.toString());
-  }
-</script>
-<script>
 /* Every word record has exactly: answer, category, difficulty. */
 (function(root){
 const source={
